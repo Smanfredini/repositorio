@@ -1,2 +1,2 @@
-a = "hola mundo"
+a = "1234"
 print(a)
